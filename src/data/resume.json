@@ -1,0 +1,61 @@
+{
+    "name": "Muhammad Satrya Yoga",
+    "profileImage": "/fotobiru.png",
+    "location": "Tangerang Selatan, Indonesia",
+    "contact": {
+        "phone": "+62 851 3679 3064",
+        "email": "msatryayoga024@gmail.com"
+    },
+    "profile": "Junior UI/UX Designer with experience creating intuitive interfaces, developing prototypes, and applying user-centered design principles. Proficient in Figma and Framer, with basic C++ programming skills. Currently studying Informatics Engineering to strengthen technical skills and product development.",
+    "education": [
+        {
+            "school": "Universitas Pamulang",
+            "degree": "Sarjana Komputer",
+            "major": "Teknik Informatika",
+            "years": "2025-Sekarang"
+        },
+        {
+            "school": "SMKN 1 Magetan",
+            "degree": "Sekolah Menengah Kejuruan",
+            "major": "Bisnis Digital",
+            "years": "2022-2025"
+        }
+    ],
+    "experience": [
+        {
+            "role": "UI/UX DESIGNER",
+            "company": "Personal Project",
+            "location": "South Tangerang, Indonesia",
+            "date": "Apr 2025-Sekarang",
+            "description": "Developing a web application project independently to strengthen UI/UX skills by conducting user research, creating personas, designing user flows, and building high-fidelity wireframes and prototypes in Figma. Creating consistent design systems and responsive interactive prototypes."
+        },
+        {
+            "role": "Operator Gudang Intern",
+            "company": "Paramesti",
+            "location": "Magetan, Jawa Timur",
+            "date": "Jul 2024-Des 2024",
+            "description": "Managed incoming and outgoing clothing, recorded stock quantities, and kept inventory organized using manual records and spreadsheets. Assisted in ensuring smooth warehouse operations by preparing goods for production and monitoring inventory levels."
+        }
+    ],
+    "skills": [
+        "UI/UX Design",
+        "Wireframing",
+        "Prototyping",
+        "Figma",
+        "Design Systems",
+        "Responsive Design",
+        "Framer (No-Code)",
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "C++ (Basic)",
+        "Google Sheets",
+        "Data Management"
+    ],
+    "certificates": [
+        {
+            "title": "Complete Udemy English Grammar for Lower Level",
+            "url": "ude.my/UC-29fd7caf-f012-47ff-bb37-e777caa7b40a"
+        }
+    ]
+}
